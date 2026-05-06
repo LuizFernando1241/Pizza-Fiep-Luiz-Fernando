@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PizzaFiep</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- MENU -->
+    <header class="header">
+        <h1 class="logo">Pizza Fiep</h1>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div> 
+        <nav class="menu" id="menu"> 
+            <a href="#">Home</a>
+            <a href="#">Cardápio</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+    <div class="overlay-menu" id="overlay"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="overlay">
+            <div class="hero-text">
+                <h2>A melhor industria<br>de pizza do<br>Brasil</h2>
+                <button>Peça Agora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="diferenciais">
+        <h2>Nossos Diferenciais</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="./tomate.png" alt="tomate">
+                <p>Ingredientes Frescos</p>
+            </div>
+            <div class="card">
+                <img src="./fogo.png" alt="Fogueira">
+                <p>Forno a Lenha</p>
+            </div>
+            <div class="card">
+                <img src="./queijo.png" alt="Queijo">
+                <p>Mussarela Artesanal</p>
+            </div>
+            <div class="card">
+                <img src="./relampago.png" alt="relampago">
+                <p>Delivery Rápido</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="cardapio">
+        <h2>Cardápio</h2>
+        <div class="lista">
+            <ul data-title="🍕 Tradicional">
+                <li>Marguerita</li>
+                <li>Calabresa</li>
+                <li>Portuguesa</li>
+                <li>Nheco</li>
+                <li>Frango com Catupiry</li>
+                <li>Quatro Queijos</li>
+                <li>Napolitana</li>
+                <li>Bolonhesa</li>
+                <li>Presunto e Queijo</li>
+                <li>Mil-Folhas com Bacon</li>
+            </ul>
+            <ul data-title="🔥 Especial">
+                <li>Camarão com Catupiry</li>
+                <li>Carne Seca com Cream Cheese</li>
+                <li>Filé Mignon com Cheddar</li>
+                <li>Frango com Barbecue</li>
+                <li>Bacon Cheddar</li>
+                <li>Cinco Queijos</li>
+                <li>Pizza com Bacon</li>
+                <li>Pizza Especial</li>
+                <li>Arroz Especial</li>
+                <li>Vegetariana Gourmet</li>
+            </ul>
+            <ul data-title="🍫 Doce">
+                <li>Chocolate ao Leite</li>
+                <li>Chocolate com Laranja</li>
+                <li>Prestígio (Chocolate com Coco)</li>
+                <li>Romeu e Juliet (Queijo com Goiabada)</li>
+                <li>Banana Nevada</li>
+                <li>Chocolate Branco com Oreo</li>
+                <li>Sorvete com Morango + Extra Condensado</li>
+                <li>Doce de Leite</li>
+                <li>Uva</li>
+                <li>Leite com Nuus ou Nuus Comida</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="sobre">
+        <div class="sobre-container">
+            <h2>Sobre Nós</h2>
+            <div class="sobre-conteudo">
+                <div class="sobre-imagem">
+                    <img src="https://www.hunts.com/sites/g/files/qyyrlu211/files/uploadedImages/img_6934_48664.jpg" alt="pizza artesanal">
+                </div>
+                <div class="sobre-texto">
+                    <p>
+                        Na Pizza FIEP, acreditamos que boas histórias começam ao redor de uma mesa. Nosso espaço nasceu com a ideia de unir pessoas, sabores e momentos especiais em um ambiente acolhedor, inspirado nas tradicionais pizzarias italianas.
+                    </p>
+                    <p>
+                        Tudo começa com ingredientes selecionados, massa preparada com cuidado e o aroma irresistível que sai do forno a lenha. Cada pizza é feita com dedicação, respeitando a tradição, mas também trazendo um toque de criatividade que torna cada experiência única.
+                    </p>
+                    <p>
+                        Mais do que servir pizzas, queremos criar memórias. Seja em um encontro entre amigos, uma pausa depois de um dia de trabalho ou uma comemoração especial, a Pizza FIEP é um lugar para compartilhar, conversar e aproveitar o melhor da boa comida.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato">
+        <h2>Entre em Contato</h2>
+
+        <div class="contato-container">
+            <div class="mapa-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.4012035439177!2d-49.27497952373345!3d-25.42484703268949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce55e3000a6f1%3A0xc52cd0912ecfc2bd!2sCol%C3%A9gio%20SESI%20Celso%20Charuri!5e0!3m2!1spt-BR!2sbr!4v1778064642087!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            
+            <div class="formulario-container">
+                <form id="contatoForm" class="formulario">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." rows="6" required></textarea>
+                    </div>
+                    <button type="button" id="enviarBtn" class="btn-enviar">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div>
+            <p>&copy; Luiz Fernando</p>
+        </div>
+        <div>
+            <p>(41) 99999-9999 &nbsp;|&nbsp; R. Paula Gomes, 270, São Francisco</p>
+        </div>
+        
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Jacques Francois', serif;
+}
+
+body{
+    background: #000;
+    color: #fff;
+}
+
+/* ====================== HEADER =============== */
+.header{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: #1C1C1C;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   
+
+    padding: 20px 80px;
+    z-index: 1000;  
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* MENU ICON(mobile) */
+.menu-toggle{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+.menu-toggle span{
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px 0;
+    transition: 0.3s;
+}
+
+/* Menu */
+.menu{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    padding: 80px 40px;
+    transition: 0.4s ease;
+    z-index: 1000;
+}
+
+.menu a{
+    margin: 15px 0;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.menu.active{
+    right: 0;
+}
+
+/* Overlay menu */
+.overlay-menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 900;
+}
+
+.overlay-menu.active{
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =========== HERO =========== */
+.hero{
+    height: 100vh;
+    background: url('./pizza-Fundo.png') center/cover no-repeat;
+    position: relative;
+}
+
+.overlay{
+    background: rgba(0,0,0,0.2);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 80px;
+}
+
+.hero-text h2{
+    font-size: 56px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text{
+    max-width: 500px;
+    text-align: right;
+}
+
+.hero-text button{
+    padding: 12px 28px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover{
+    background: #87331a;
+}
+
+/* ================= DIFERENCIAIS =========== */
+.diferenciais{
+    background: #145A32;
+    padding: 80px 20px;
+    text-align: center;    
+}
+
+.diferenciais h2{
+    margin-bottom: 50px;
+    font-size: 28px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background: #1E6F43;
+    padding: 30px 20px;
+    border-radius: 15px;
+    width: 180px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card img{
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.card p{
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+/* ================= CARDÁPIO ================= */
+.cardapio{
+    background: #f4f4f4;
+    color: #000;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.cardapio h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+.lista{
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    justify-content: space-between;
+}
+
+.lista ul{
+    list-style: none;
+    flex: 1;
+}
+
+.lista ul::before{
+    content: attr(data-title);
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.lista li{
+    margin: 6px 0;
+    position: relative;
+    padding-left: 15px;
+    font-size: 14px;
+}
+
+.lista li::before{
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #000;
+}
+
+.sobre{
+    background: #1a1a1a;
+    padding: 80px 20px;
+}
+
+.sobre-container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.sobre-container h2{
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.sobre-conteudo{
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.sobre-imagem img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+.sobre-texto{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sobre-texto p{
+    font-size: 15px;
+    line-height: 1.75;
+    color: #d4d4d4;
+}
+
+.contato{
+    background: #111;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contato h2{
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.contato-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.mapa-container{
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.mapa-container iframe{
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    border-radius: 10px;
+}
+
+.formulario-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label{
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #fff;
+}
+
+.form-group input,
+.form-group textarea{
+    padding: 12px 15px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #1e1e1e;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+    color: #666;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    outline: none;
+    border-color: #155E3A;
+    box-shadow: 0 0 5px rgba(21, 94, 58, 0.3);
+}
+
+.btn-enviar{
+    padding: 12px 28px;
+    background: #155E3A;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+    align-self: flex-end;
+}
+
+.btn-enviar:hover{
+    background: #0d4a2d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-enviar:active{
+    transform: translateY(0);
+}
+
+footer{
+    background: #1C1C1C;
+    padding: 30px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333;
+}
+
+footer p{
+    font-size: 13px;
+    color: #aaa;
+}
+
+@media (max-width: 768px){
+    .header{
+        padding: 20px 20px;
+    }
+
+    .overlay{
+        padding: 0 20px;
+    }
+
+    .hero-text h2{
+        font-size: 32px;
+    }
+
+    .diferenciais{
+        padding: 40px 20px;
+    }
+
+    .cardapio{
+        padding: 40px 20px;
+    }
+
+    .lista{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sobre-conteudo{
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-imagem img{
+        height: 260px;
+    }
+
+    .contato-container{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .mapa-container iframe{
+        min-height: 300px;
+    }
+
+    footer{
+        flex-direction: column;
+        gap: 10px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+}
